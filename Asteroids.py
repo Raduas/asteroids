@@ -149,6 +149,7 @@ class Laser(SpaceObject):
         for ast in objects:
             if isinstance(ast, Asteroid) and overlaps(ast, self):
                 ast.delete()
+
 def distance(a, b, wrap_size):
     """Distance in one direction (x or y)"""
     result = abs(a - b)
